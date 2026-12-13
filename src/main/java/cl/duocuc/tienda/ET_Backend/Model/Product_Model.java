@@ -10,7 +10,7 @@ public class Product_Model {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, length = 120)
+    @Column(name = "name", length = 255, nullable = false)
     private String name;
 
     @Column(length = 500)
