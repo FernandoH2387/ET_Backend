@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>cl.duocuc.tienda</groupId>
-	<artifactId>tienda-backend</artifactId>
+	<artifactId>ET_Backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
